@@ -1,0 +1,19 @@
+﻿  button.cpp
+  main.cpp
+C:\Users\qq134\source\repos\english p\versions\v_0.1.1\main.cpp(154,30): warning C4390: “;”: 找到空的受控语句；这是否是有意的?
+C:\Users\qq134\source\repos\english p\versions\v_0.1.1\main.cpp(168,23): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\versions\v_0.1.1\main.cpp(172,30): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\versions\v_0.1.1\main.cpp(180,31): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\versions\v_0.1.1\main.cpp(188,31): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\versions\v_0.1.1\main.cpp(196,31): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\versions\v_0.1.1\main.cpp(166,30): warning C4390: “;”: 找到空的受控语句；这是否是有意的?
+C:\Users\qq134\source\repos\english p\versions\v_0.1.1\main.cpp(214,62): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\versions\v_0.1.1\main.cpp(244,62): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\versions\v_0.1.1\main.cpp(244,34): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\versions\v_0.1.1\main.cpp(247,58): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\versions\v_0.1.1\main.cpp(249,54): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\versions\v_0.1.1\main.cpp(251,54): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\versions\v_0.1.1\main.cpp(292,32): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+  string_turn.cpp
+  正在生成代码...
+  english p.vcxproj -> C:\Users\qq134\source\repos\english p\versions\v_0.1.1\x64\Debug\english p.exe

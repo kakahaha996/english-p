@@ -1,0 +1,22 @@
+﻿  main.cpp
+C:\Users\qq134\source\repos\english p\main.cpp(255,34): warning C4390: “;”: 找到空的受控语句；这是否是有意的?
+C:\Users\qq134\source\repos\english p\main.cpp(277,45): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(281,29): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(285,50): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(285,37): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(293,56): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(293,42): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(301,56): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(301,42): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(309,56): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(309,42): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(317,56): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(317,42): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(342,62): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(379,62): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(379,34): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(383,58): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(385,54): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(387,54): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(428,32): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+  english p.vcxproj -> C:\Users\qq134\source\repos\english p\x64\Debug\english p.exe

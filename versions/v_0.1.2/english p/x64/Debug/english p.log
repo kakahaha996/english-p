@@ -1,0 +1,16 @@
+﻿  main.cpp
+C:\Users\qq134\source\repos\english p\main.cpp(211,34): warning C4390: “;”: 找到空的受控语句；这是否是有意的?
+C:\Users\qq134\source\repos\english p\main.cpp(233,29): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(237,37): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(245,42): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(253,42): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(261,42): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(269,42): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(294,62): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(328,62): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(328,34): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(332,58): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(334,54): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(336,54): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\qq134\source\repos\english p\main.cpp(377,32): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+  english p.vcxproj -> C:\Users\qq134\source\repos\english p\x64\Debug\english p.exe
